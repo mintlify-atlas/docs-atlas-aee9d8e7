@@ -1,0 +1,126 @@
+{
+  "projectType": "infrastructure",
+  "projectName": "Syntalix-Orion",
+  "projectDescription": "Infrastructure-as-Code platform for automated and secure deployment of Docker Swarm clusters with Ansible",
+  "theme": "aspen",
+  "primaryColor": "#94cb04",
+  "lightColor": "#545454",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "requirements"
+            ]
+          },
+          {
+            "group": "Installation",
+            "pages": [
+              "installation/setup",
+              "installation/verification",
+              "installation/uninstall"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/docker-swarm",
+              "concepts/service-registry",
+              "concepts/automation-flow"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/deploying-applications",
+              "guides/managing-services",
+              "guides/multi-node-cluster",
+              "guides/custom-applications"
+            ]
+          },
+          {
+            "group": "Security",
+            "pages": [
+              "security/overview",
+              "security/hardening",
+              "security/secrets-management",
+              "security/network-isolation"
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "operations/monitoring",
+              "operations/backup-restore",
+              "operations/troubleshooting",
+              "operations/scaling"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Reference",
+        "groups": [
+          {
+            "group": "Components",
+            "pages": [
+              "reference/traefik",
+              "reference/portainer",
+              "reference/docker-engine",
+              "reference/ansible-roles"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "reference/playbook-structure",
+              "reference/inventory",
+              "reference/application-manifests",
+              "reference/environment-variables"
+            ]
+          },
+          {
+            "group": "Scripts",
+            "pages": [
+              "reference/setup-script",
+              "reference/python-wizard",
+              "reference/deployment-scripts"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Automated Docker Swarm cluster deployment",
+    "Infrastructure-as-Code with Ansible automation",
+    "Integrated Traefik reverse proxy with automatic TLS",
+    "Portainer container management interface",
+    "Modular service registry system",
+    "Security hardening by design",
+    "Interactive Python wizard for application deployment",
+    "Multi-node cluster support with overlay networking",
+    "Idempotent and reproducible deployments"
+  ],
+  "publicApiSurface": [
+    "setup.sh - Master installation script",
+    "uninstall.sh - Clean uninstallation script",
+    "playbook.yml - Main Ansible orchestrator",
+    "Orion-Python-Ansible/scripts/main.py - Interactive service installer wizard",
+    "Ansible Role: common - System preparation and base packages",
+    "Ansible Role: docker - Docker Engine installation and configuration",
+    "Ansible Role: desplegador_aplicaciones - Application deployment automation",
+    "ServiceRegistry.scan_registry() - Service discovery from registry manifests",
+    "ServiceRegistry.get_services_by_category() - Retrieve services by category",
+    "ConfigManager.load_variables() - Load and manage service variables",
+    "TemplateManager.render_template() - Render Jinja2 stack templates",
+    "docker stack deploy - Deploy services to Swarm cluster"
+  ]
+}
